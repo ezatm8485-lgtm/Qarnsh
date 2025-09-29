@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Qarnash - مسابقة فلسطين</title>
+<style>
+  body {
+    background-color: #d4f1d4; /* أخضر فاتح */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+  }
+  header {
+    margin-bottom: 30px;
+  }
+  img.flag {
+    width: 80px;
+  }
+  h1 {
+    color: #226622; /* أخضر داكن */
+  }
+  form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #226622;
+  }
+  button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  button:hover {
+    background-color: #3e8e41;
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Palestine.svg/320px-Flag_of_Palestine.svg.png" alt="علم فلسطين" class="flag" />
+  <h1>مرحبا بك في مسابقة Qarnash</h1>
+  <p>أدخل اسمك ورمز الدخول للبدء في التحدي!</p>
+</header>
+
+<form id="quizForm" onsubmit="startQuiz(event)">
+  <input type="text" placeholder="الاسم" id="name" required />
+  <input type="text" placeholder="كود الدخول" id="code" required />
+  <button type="submit">ابدأ المسابقة</button>
+</form>
+
+<script>
+  function startQuiz(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const code = document.getElementById('code').value.trim();
+    if (name && code) {
+      alert(`مرحباً يا ${name}! شكراً لانضمامك للمسابقة.`);
+      // هنا ممكن تضيف كود لبدء المسابقة فعليًا
+    }
+  }
+</script>
+
+</body>
+</html>
